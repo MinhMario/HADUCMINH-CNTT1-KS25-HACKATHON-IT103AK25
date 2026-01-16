@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <style>
+            *{
+                margin: 0;
+                padding:0;
+                box-sizing: border-box;
+            }
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color:rgb(92, 88, 88);
+            }
+            .first{
+                background-color:rgb(9, 75, 75);
+                color:white;
+                text-align: center;
+                height:100px;
+                padding:10px;
+                font-weight: bold;
+            }
+            .nav{
+                margin-top: 10px;
+                padding:10px;
+                transition: 0.2;
+            }
+             .nav a{
+                text-decoration: none;
+                color:white;
+                margin-right: 10px;
+            }
+            .nav a:hover{
+                text-decoration: underline;
+            }
+            .banner{
+                width: 100%;
+                position: relative;
+            }
+            
+            .banner img{
+                width: 100%;
+                height:200px;
+            }
+            .banner-content{
+                width:800px;
+                height: 100px;
+                position: absolute;
+                padding:20px;
+                left:200px;
+                top:30%;
+                background-color: black;
+                color:white;
+                opacity:0.8;
+            }
+            .introduce{
+                margin-left: 20px;
+                background-color: black;
+                margin-top: 10px;
+                width:1200px;
+                height:175px;
+                color:white;
+                padding:20px;
+            }
+            .introduce h2{
+                color:rgb(114, 165, 216);
+                margin-top: 20px;
+            }
+            .introduce p{
+                margin-top: 5px;
+            }
+            .list-content{
+                background-color: black;
+                gap:20px;
+                color:white;
+                padding:20px;
+                width:1200px;
+                margin-left: 20px;
+                height: 375px;
+                margin-top: 10px;
+            }
+            .list-content h2{
+               color:rgb(114, 165, 216);
+            }
+            .list{
+                display: flex;
+            }
+            .list-book{
+                margin-left: 20px;
+                margin-top: 20px;
+                margin-right: 80px;
+                background-color:rgb(46, 46, 46);
+                height:200px;
+                text-align: center;
+                position: relative;
+            }
+            .bonus{
+                width: fit-content ;
+                height: fit-content;
+                background-color: red;
+                color: white;
+                position: absolute;
+                left:5px;
+                top: 5px;
+                padding:5px;
+                transition: 0.2;
+            }
+            .list-book img{
+                height:200px;
+                width:100%;
+            }
+            .list-book :hover{
+                transform: scale(1.25);
+            }
+            .manage{
+                 background-color: black;
+                gap:20px;
+                color:white;
+                padding:20px;
+                width:1200px;
+                margin-left: 20px;
+                height: 200px;
+                margin-top: 10px;
+            }
+            .manage h2{
+                color:rgb(114, 165, 216);
+            }
+            .manage table {
+                width:1000px;
+                text-align: center;
+            }
+             .manage table th{
+                background-color: darkcyan;
+             }
+            .borrow h2{
+                 color:rgb(114, 165, 216);
+            }
+            .borrow{
+                background-color: black;
+                gap:20px;
+                color:white;
+                padding:20px;
+                width:1200px;
+                margin-left: 20px;
+                height: 210px;
+                margin-top: 10px;
+            }
+            .borrow input[type="text"]{
+                margin-top: 5px;
+                border: 1px white;
+                width: 1000px;
+                height:25px;
+                margin-left: 50px;
+            }
+            .borrow input[type="submit"]{
+                background-color: darkslategrey;
+                color:white;
+                border-radius: 5px;
+                margin-top: 8px;
+                width:1000px;
+                text-align: center;
+                height: 50px;
+                margin-left: 50px;
+            }
+            .end{
+                background-color:darkcyan;
+                color: white;
+                text-align: center;
+                padding:20px;
+                margin-top: 10px;
+                width:100% ;
+                height:80px;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="first">
+        <h1>📚 Thư viện sinh viên</h1>
+        <div class="nav">
+        <a href="">Trang chủ</a>
+        <a href="a">Sách</a>
+        <a href="a">Mượn sách</a>
+        <a href="a">Liên hệ</a>
+        </div>
+        </section>
+        <section class="banner">
+            <img src="../HN-KS25-HADUCMINH-CNTT1-HACKATHON1-de05/banner.jpg">
+            <div class="banner-content">
+                <h2>Hệ Thống Quản Lý Thư Viện</h2>
+                <p>📖 Tri thức-Kết nối-Phát triển</p>
+            </div>
+        </section>
+        <section class="introduce">
+            <h2>📘 Giới thiệu thư viện</h2>
+            <p>Thư viện sinh viên là nơi lưu trữ và cung cấp các tài liệu học tập,nghiên cứu phục vụ sinh
+                viên và giảng viên trong nhà trường.
+            </p>
+        </section>
+        <section class="list-content">
+            <h2>📚 Danh mục sách</h2>
+            <div class="list">
+            <div class="list-book">
+             <img src="../HN-KS25-HADUCMINH-CNTT1-HACKATHON1-de05/first book.jpg">
+             <p>Lập trình Web</p>
+             <p>Thể loại:CNTT</p>   
+             <div class="bonus">
+                <p>HOT</p>
+             </div>
+            </div>
+            <div class="list-book">
+             <img src="../HN-KS25-HADUCMINH-CNTT1-HACKATHON1-de05/second book.jpg">
+             <p>Cơ sở dữ liệu</p>
+             <p>Thể loại:CNTT</p>   
+            </div>
+            <div class="list-book">
+             <img src="../HN-KS25-HADUCMINH-CNTT1-HACKATHON1-de05/third book.jpg">
+             <p>Kỹ năng học tập</p>
+             <p>Thể loại:Kỹ năng</p>   
+             <div class="bonus">
+                <p>NEW</p>
+             </div>
+            </div>
+            <div class="list-book">
+             <img src="../HN-KS25-HADUCMINH-CNTT1-HACKATHON1-de05/forth book.jpg">
+             <p>Toán rời rạc</p>
+             <p>Thể loại:Toán học</p>   
+            </div>
+            </div>
+        </section>
+        <section class="manage">
+            <h2>📊 Quản lý sách</h2>
+            <br>
+            <table border="1" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Mã sách</th>
+                        <th>Tên sách</th>
+                        <th>Tác giả</th>
+                        <th>Tình trạng</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S001</td>
+                        <td>Lập trình Web</td>
+                        <td>Nguyễn Văn A</td>
+                        <td>Còn</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>S002</td>
+                        <td>Cơ sở dữ liệu</td>
+                        <td>Trần Thị B</td>
+                        <td>Hết</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <section class="borrow">
+            <h2>📝 Mượn sách</h2>
+            <input type="text" name="name" id="name" placeholder="Họ và tên"><br>
+            <input type="text" name="MSV" id="MSV" placeholder="Mã sinh viên"><br>
+            <input type="text" name="book-name" id="book-name" placeholder="Tên sách cần mượn"><br>
+            <input type="submit" value="Gửi yêu cầu">
+        </section>
+    </body>
+    <foot>
+        <div class="end">
+        &#169;2026 Thư viện sinh viên
+        </div>
+    </foot>
+    </html>
